@@ -1,0 +1,4 @@
+{
+  "sequence_length": 15,
+  "retrain_interval_hours": 1
+}
